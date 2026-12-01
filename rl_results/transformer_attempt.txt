@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/mnt/data/transformer_code_search_project2/run_rl_evaluation.py", line 262, in <module>
+    evaluate(args.backend,args.output)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/transformer_code_search_project2/run_rl_evaluation.py", line 143, in evaluate
+    queries, table, docs = legacy_table() if backend=='legacy' else fresh_table(backend)
+                                                                    ~~~~~~~~~~~^^^^^^^^^
+  File "/mnt/data/transformer_code_search_project2/run_rl_evaluation.py", line 85, in fresh_table
+    from sentence_transformers import SentenceTransformer
+ModuleNotFoundError: No module named 'sentence_transformers'

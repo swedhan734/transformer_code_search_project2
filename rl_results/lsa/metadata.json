@@ -1,0 +1,127 @@
+{
+  "backend": "lsa",
+  "model": "TF-IDF + SVD (not Transformer)",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "alpha": 0.5,
+  "weights": [
+    0.0,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    1.0
+  ],
+  "features": [
+    "bias",
+    "length",
+    "identifier",
+    "code_punctuation",
+    "digits"
+  ],
+  "train_queries": 144,
+  "heldout_queries": 72,
+  "corpus_functions": 72,
+  "best_fixed_weight": 0.0,
+  "training_arm_hit5": [
+    0.5972222222222222,
+    0.5763888888888888,
+    0.5694444444444444,
+    0.5486111111111112,
+    0.5486111111111112,
+    0.5416666666666666,
+    0.5208333333333334
+  ],
+  "identifier_attack_hit5": {
+    "identifier": 1.0,
+    "paraphrase": 0.0
+  },
+  "deployment_seed": 11,
+  "limitations": "Legacy is retrospective and previously evaluated; fresh benchmark is AI-assisted, single-target, small; no real users; seeds share the same test set.",
+  "summary": [
+    {
+      "policy": "LinUCB",
+      "reward_mean": 0.6444444444444445,
+      "reward_std": 0.06101634065691331,
+      "hit1_mean": 0.4166666666666667,
+      "hit1_std": 0.049104637582399135,
+      "precision_mean": 0.1288888888888889,
+      "precision_std": 0.012203268131382661,
+      "recall_mean": 0.6444444444444445,
+      "recall_std": 0.06101634065691331,
+      "mrr_mean": 0.4969444444444443,
+      "mrr_std": 0.04956607188212941
+    },
+    {
+      "policy": "Best fixed",
+      "reward_mean": 0.7222222222222222,
+      "reward_std": 0.0,
+      "hit1_mean": 0.5,
+      "hit1_std": 0.0,
+      "precision_mean": 0.14444444444444443,
+      "precision_std": 0.0,
+      "recall_mean": 0.7222222222222222,
+      "recall_std": 0.0,
+      "mrr_mean": 0.575925925925926,
+      "mrr_std": 0.0
+    },
+    {
+      "policy": "Cheapest (BM25)",
+      "reward_mean": 0.7222222222222222,
+      "reward_std": 0.0,
+      "hit1_mean": 0.5,
+      "hit1_std": 0.0,
+      "precision_mean": 0.14444444444444443,
+      "precision_std": 0.0,
+      "recall_mean": 0.7222222222222222,
+      "recall_std": 0.0,
+      "mrr_mean": 0.575925925925926,
+      "mrr_std": 0.0
+    },
+    {
+      "policy": "Semantic only",
+      "reward_mean": 0.5555555555555556,
+      "reward_std": 0.0,
+      "hit1_mean": 0.3472222222222222,
+      "hit1_std": 0.0,
+      "precision_mean": 0.11111111111111112,
+      "precision_std": 1.5515838457795457e-17,
+      "recall_mean": 0.5555555555555556,
+      "recall_std": 0.0,
+      "mrr_mean": 0.4268518518518518,
+      "mrr_std": 4.8074067159589095e-17
+    },
+    {
+      "policy": "Random",
+      "reward_mean": 0.6361111111111111,
+      "reward_std": 0.022821773229381927,
+      "hit1_mean": 0.4083333333333333,
+      "hit1_std": 0.007607257743127311,
+      "precision_mean": 0.1272222222222222,
+      "precision_std": 0.00456435464587638,
+      "recall_mean": 0.6361111111111111,
+      "recall_std": 0.022821773229381927,
+      "mrr_mean": 0.48680555555555555,
+      "mrr_std": 0.006888275933503033
+    },
+    {
+      "policy": "Project 1 (75/25)",
+      "reward_mean": 0.6527777777777778,
+      "reward_std": 0.0,
+      "hit1_mean": 0.4166666666666667,
+      "hit1_std": 0.0,
+      "precision_mean": 0.13055555555555554,
+      "precision_std": 1.962615573354719e-17,
+      "recall_mean": 0.6527777777777778,
+      "recall_std": 0.0,
+      "mrr_mean": 0.4942129629629629,
+      "mrr_std": 0.0
+    }
+  ]
+}

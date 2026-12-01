@@ -1,0 +1,73 @@
+id,query,group,split,relevant_ids,reward,hit1,precision,recall,mrr
+f001-q0,check whether a mail address has a plausible format,paraphrase,test,"[""f001.py::validate_email""]",0,0,0.0,0.0,0.0
+f001-q1,reject malformed electronic mail strings,paraphrase,test,"[""f001.py::validate_email""]",0,0,0.0,0.0,0.0
+f001-q2,find the validate_email function,identifier,test,"[""f001.py::validate_email""]",1,1,0.2,1.0,1.0
+f002-q0,make a human readable URL fragment from a heading,paraphrase,test,"[""f002.py::slugify_title""]",0,0,0.0,0.0,0.0
+f002-q1,convert article headings into lowercase hyphen separated links,paraphrase,test,"[""f002.py::slugify_title""]",0,0,0.0,0.0,0.0
+f002-q2,find the slugify_title function,identifier,test,"[""f002.py::slugify_title""]",1,1,0.2,1.0,1.0
+f003-q0,remove angle bracket tags from a web page string,paraphrase,test,"[""f003.py::strip_markup""]",0,0,0.0,0.0,0.0
+f003-q1,extract plain text by discarding HTML tags,paraphrase,test,"[""f003.py::strip_markup""]",0,0,0.0,0.0,0.0
+f003-q2,find the strip_markup function,identifier,test,"[""f003.py::strip_markup""]",1,1,0.2,1.0,1.0
+f008-q0,read a year month day string into a calendar object,paraphrase,test,"[""f008.py::parse_iso_date""]",0,0,0.0,0.0,0.0
+f008-q1,convert YYYY-MM-DD notation to a date,paraphrase,test,"[""f008.py::parse_iso_date""]",0,0,0.0,0.0,0.0
+f008-q2,find the parse_iso_date function,identifier,test,"[""f008.py::parse_iso_date""]",1,1,0.2,1.0,1.0
+f010-q0,measure the elapsed calendar days separating two dates,paraphrase,test,"[""f010.py::days_between""]",0,0,0.0,0.0,0.0
+f010-q1,subtract two calendar dates to get a duration in days,paraphrase,test,"[""f010.py::days_between""]",0,0,0.0,0.0,0.0
+f010-q2,find the days_between function,identifier,test,"[""f010.py::days_between""]",1,1,0.2,1.0,1.0
+f011-q0,tell whether a calendar date is Saturday or Sunday,paraphrase,test,"[""f011.py::is_weekend""]",0,0,0.0,0.0,0.0
+f011-q1,detect nonworking days at the end of the week,paraphrase,test,"[""f011.py::is_weekend""]",0,0,0.0,0.0,0.0
+f011-q2,find the is_weekend function,identifier,test,"[""f011.py::is_weekend""]",1,1,0.2,1.0,1.0
+f012-q0,advance a date while skipping Saturday and Sunday,paraphrase,test,"[""f012.py::add_business_days""]",0,0,0.0,0.0,0.0
+f012-q1,compute a deadline after a number of weekdays,paraphrase,test,"[""f012.py::add_business_days""]",0,0,0.0,0.0,0.0
+f012-q2,find the add_business_days function,identifier,test,"[""f012.py::add_business_days""]",1,1,0.2,1.0,1.0
+f014-q0,deserialize a string containing JSON into Python objects,paraphrase,test,"[""f014.py::parse_json""]",0,0,0.0,0.0,0.0
+f014-q1,read structured JSON content into a dictionary or list,paraphrase,test,"[""f014.py::parse_json""]",0,0,0.0,0.0,0.0
+f014-q2,find the parse_json function,identifier,test,"[""f014.py::parse_json""]",1,1,0.2,1.0,1.0
+f017-q0,export dictionaries as comma separated tabular records,paraphrase,test,"[""f017.py::write_csv_rows""]",0,0,0.0,0.0,0.0
+f017-q1,save records in a spreadsheet compatible text format,paraphrase,test,"[""f017.py::write_csv_rows""]",0,0,0.0,0.0,0.0
+f017-q2,find the write_csv_rows function,identifier,test,"[""f017.py::write_csv_rows""]",1,1,0.2,1.0,1.0
+f019-q0,compute a cryptographic fingerprint for file contents,paraphrase,test,"[""f019.py::file_sha256""]",0,0,0.0,0.0,0.0
+f019-q1,produce a hexadecimal checksum using SHA-256,paraphrase,test,"[""f019.py::file_sha256""]",0,0,0.0,0.0,0.0
+f019-q2,find the file_sha256 function,identifier,test,"[""f019.py::file_sha256""]",1,1,0.2,1.0,1.0
+f023-q0,turn a list of lists into one sequence,paraphrase,test,"[""f023.py::flatten_nested""]",0,0,0.0,0.0,0.0
+f023-q1,combine nested groups of elements into a single level,paraphrase,test,"[""f023.py::flatten_nested""]",0,0,0.0,0.0,0.0
+f023-q2,find the flatten_nested function,identifier,test,"[""f023.py::flatten_nested""]",1,1,0.2,1.0,1.0
+f026-q0,combine two mappings with the second one taking precedence,paraphrase,test,"[""f026.py::merge_dicts""]",0,0,0.0,0.0,0.0
+f026-q1,overlay key value collections and overwrite conflicts,paraphrase,test,"[""f026.py::merge_dicts""]",0,0,0.0,0.0,0.0
+f026-q2,find the merge_dicts function,identifier,test,"[""f026.py::merge_dicts""]",1,1,0.2,1.0,1.0
+f027-q0,swap mapping keys with their associated values,paraphrase,test,"[""f027.py::invert_dict""]",0,0,0.0,0.0,0.0
+f027-q1,reverse a dictionary lookup direction,paraphrase,test,"[""f027.py::invert_dict""]",0,0,0.0,0.0,0.0
+f027-q2,find the invert_dict function,identifier,test,"[""f027.py::invert_dict""]",1,1,0.2,1.0,1.0
+f037-q0,compute straight line separation between two points,paraphrase,test,"[""f037.py::euclidean_distance""]",0,0,0.0,0.0,0.0
+f037-q1,measure geometric distance between coordinate vectors,paraphrase,test,"[""f037.py::euclidean_distance""]",0,0,0.0,0.0,0.0
+f037-q2,find the euclidean_distance function,identifier,test,"[""f037.py::euclidean_distance""]",1,1,0.2,1.0,1.0
+f038-q0,calculate great circle distance between geographic coordinates,paraphrase,test,"[""f038.py::haversine_distance""]",0,0,0.0,0.0,0.0
+f038-q1,estimate kilometers separating two locations on Earth,paraphrase,test,"[""f038.py::haversine_distance""]",0,0,0.0,0.0,0.0
+f038-q2,find the haversine_distance function,identifier,test,"[""f038.py::haversine_distance""]",1,1,0.2,1.0,1.0
+f041-q0,calculate investment growth with yearly reinvested earnings,paraphrase,test,"[""f041.py::compound_interest""]",0,0,0.0,0.0,0.0
+f041-q1,find the future balance when interest earns interest,paraphrase,test,"[""f041.py::compound_interest""]",0,0,0.0,0.0,0.0
+f041-q2,find the compound_interest function,identifier,test,"[""f041.py::compound_interest""]",1,1,0.2,1.0,1.0
+f042-q0,compute interest without reinvesting previous earnings,paraphrase,test,"[""f042.py::simple_interest""]",0,0,0.0,0.0,0.0
+f042-q1,find the financing charge at a constant annual rate without compounding,paraphrase,test,"[""f042.py::simple_interest""]",0,0,0.0,0.0,0.0
+f042-q2,find the simple_interest function,identifier,test,"[""f042.py::simple_interest""]",1,1,0.2,1.0,1.0
+f045-q0,turn binary bytes into printable ASCII transport text,paraphrase,test,"[""f045.py::base64_encode""]",0,0,0.0,0.0,0.0
+f045-q1,represent raw bytes using the base sixty four alphabet,paraphrase,test,"[""f045.py::base64_encode""]",0,0,0.0,0.0,0.0
+f045-q2,find the base64_encode function,identifier,test,"[""f045.py::base64_encode""]",1,1,0.2,1.0,1.0
+f046-q0,recover original bytes from base sixty four text,paraphrase,test,"[""f046.py::base64_decode""]",0,0,0.0,0.0,0.0
+f046-q1,decode printable binary transport representation,paraphrase,test,"[""f046.py::base64_decode""]",0,0,0.0,0.0,0.0
+f046-q2,find the base64_decode function,identifier,test,"[""f046.py::base64_decode""]",1,1,0.2,1.0,1.0
+f047-q0,derive a salted password verifier using repeated hashing,paraphrase,test,"[""f047.py::hash_password""]",0,0,0.0,0.0,0.0
+f047-q1,create a slow cryptographic digest for a user secret,paraphrase,test,"[""f047.py::hash_password""]",0,0,0.0,0.0,0.0
+f047-q2,find the hash_password function,identifier,test,"[""f047.py::hash_password""]",1,1,0.2,1.0,1.0
+f055-q0,check whether text is a valid four octet network address,paraphrase,test,"[""f055.py::validate_ipv4""]",0,0,0.0,0.0,0.0
+f055-q1,reject invalid IPv4 address strings,paraphrase,test,"[""f055.py::validate_ipv4""]",0,0,0.0,0.0,0.0
+f055-q2,find the validate_ipv4 function,identifier,test,"[""f055.py::validate_ipv4""]",1,1,0.2,1.0,1.0
+f058-q0,find elements shared by two collections,paraphrase,test,"[""f058.py::intersection_sets""]",0,0,0.0,0.0,0.0
+f058-q1,return values occurring in both input groups,paraphrase,test,"[""f058.py::intersection_sets""]",0,0,0.0,0.0,0.0
+f058-q2,find the intersection_sets function,identifier,test,"[""f058.py::intersection_sets""]",1,1,0.2,1.0,1.0
+f060-q0,exchange rows and columns in a rectangular array,paraphrase,test,"[""f060.py::transpose_matrix""]",0,0,0.0,0.0,0.0
+f060-q1,flip a matrix across its main diagonal,paraphrase,test,"[""f060.py::transpose_matrix""]",0,0,0.0,0.0,0.0
+f060-q2,find the transpose_matrix function,identifier,test,"[""f060.py::transpose_matrix""]",1,1,0.2,1.0,1.0
+f069-q0,list all prime numbers up to a numeric bound,paraphrase,test,"[""f069.py::sieve_primes""]",0,0,0.0,0.0,0.0
+f069-q1,find primes by crossing out composite multiples,paraphrase,test,"[""f069.py::sieve_primes""]",0,0,0.0,0.0,0.0
+f069-q2,find the sieve_primes function,identifier,test,"[""f069.py::sieve_primes""]",1,1,0.2,1.0,1.0

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "f000",
+    "name": "normalize_email",
+    "code": "def normalize_email(address):\n    return address.strip().lower()"
+  },
+  {
+    "id": "f001",
+    "name": "validate_email",
+    "code": "def validate_email(address):\n    return bool(re.fullmatch(r\"[^@\\s]+@[^@\\s]+\\.[^@\\s]+\", address))"
+  },
+  {
+    "id": "f002",
+    "name": "slugify_title",
+    "code": "def slugify_title(title):\n    return re.sub(r\"[^a-z0-9]+\", \"-\", title.lower()).strip(\"-\")"
+  },
+  {
+    "id": "f003",
+    "name": "strip_markup",
+    "code": "def strip_markup(html):\n    return re.sub(r\"<[^>]+>\", \"\", html)"
+  },
+  {
+    "id": "f004",
+    "name": "truncate_text",
+    "code": "def truncate_text(text, limit):\n    return text if len(text) <= limit else text[:max(0, limit-3)] + \"...\""
+  },
+  {
+    "id": "f005",
+    "name": "count_words",
+    "code": "def count_words(text):\n    return len(text.split())"
+  },
+  {
+    "id": "f006",
+    "name": "reverse_words",
+    "code": "def reverse_words(text):\n    return \" \".join(reversed(text.split()))"
+  },
+  {
+    "id": "f007",
+    "name": "is_palindrome",
+    "code": "def is_palindrome(text):\n    s = re.sub(r\"[^a-z0-9]\", \"\", text.lower())\n    return s == s[::-1]"
+  },
+  {
+    "id": "f008",
+    "name": "parse_iso_date",
+    "code": "def parse_iso_date(value):\n    return datetime.date.fromisoformat(value)"
+  },
+  {
+    "id": "f009",
+    "name": "format_date",
+    "code": "def format_date(value):\n    return value.strftime(\"%Y-%m-%d\")"
+  },
+  {
+    "id": "f010",
+    "name": "days_between",
+    "code": "def days_between(start, end):\n    return (end - start).days"
+  },
+  {
+    "id": "f011",
+    "name": "is_weekend",
+    "code": "def is_weekend(day):\n    return day.weekday() >= 5"
+  },
+  {
+    "id": "f012",
+    "name": "add_business_days",
+    "code": "def add_business_days(day, count):\n    while count > 0:\n        day += datetime.timedelta(days=1)\n        if day.weekday() < 5: count -= 1\n    return day"
+  },
+  {
+    "id": "f013",
+    "name": "unix_timestamp",
+    "code": "def unix_timestamp(value):\n    return int(value.timestamp())"
+  },
+  {
+    "id": "f014",
+    "name": "parse_json",
+    "code": "def parse_json(text):\n    return json.loads(text)"
+  },
+  {
+    "id": "f015",
+    "name": "write_json",
+    "code": "def write_json(path, obj):\n    with open(path, \"w\", encoding=\"utf-8\") as f:\n        json.dump(obj, f, indent=2)"
+  },
+  {
+    "id": "f016",
+    "name": "read_csv_rows",
+    "code": "def read_csv_rows(path):\n    with open(path, newline=\"\", encoding=\"utf-8\") as f:\n        return list(csv.DictReader(f))"
+  },
+  {
+    "id": "f017",
+    "name": "write_csv_rows",
+    "code": "def write_csv_rows(path, rows, fields):\n    with open(path, \"w\", newline=\"\") as f:\n        w = csv.DictWriter(f, fieldnames=fields)\n        w.writeheader()\n        w.writerows(rows)"
+  },
+  {
+    "id": "f018",
+    "name": "file_extension",
+    "code": "def file_extension(path):\n    return pathlib.Path(path).suffix.lower()"
+  },
+  {
+    "id": "f019",
+    "name": "file_sha256",
+    "code": "def file_sha256(path):\n    return hashlib.sha256(pathlib.Path(path).read_bytes()).hexdigest()"
+  },
+  {
+    "id": "f020",
+    "name": "ensure_directory",
+    "code": "def ensure_directory(path):\n    pathlib.Path(path).mkdir(parents=True, exist_ok=True)"
+  },
+  {
+    "id": "f021",
+    "name": "list_python_files",
+    "code": "def list_python_files(root):\n    return list(pathlib.Path(root).rglob(\"*.py\"))"
+  },
+  {
+    "id": "f022",
+    "name": "deduplicate_ordered",
+    "code": "def deduplicate_ordered(items):\n    return list(dict.fromkeys(items))"
+  },
+  {
+    "id": "f023",
+    "name": "flatten_nested",
+    "code": "def flatten_nested(items):\n    return [x for group in items for x in group]"
+  },
+  {
+    "id": "f024",
+    "name": "chunk_list",
+    "code": "def chunk_list(items, size):\n    return [items[i:i+size] for i in range(0, len(items), size)]"
+  },
+  {
+    "id": "f025",
+    "name": "group_by_key",
+    "code": "def group_by_key(rows, key):\n    out = collections.defaultdict(list)\n    for row in rows: out[row[key]].append(row)\n    return dict(out)"
+  },
+  {
+    "id": "f026",
+    "name": "merge_dicts",
+    "code": "def merge_dicts(left, right):\n    return {**left, **right}"
+  },
+  {
+    "id": "f027",
+    "name": "invert_dict",
+    "code": "def invert_dict(mapping):\n    return {value: key for key, value in mapping.items()}"
+  },
+  {
+    "id": "f028",
+    "name": "top_k_frequent",
+    "code": "def top_k_frequent(items, k):\n    return collections.Counter(items).most_common(k)"
+  },
+  {
+    "id": "f029",
+    "name": "binary_search",
+    "code": "def binary_search(items, target):\n    i = bisect.bisect_left(items, target)\n    return i if i < len(items) and items[i] == target else -1"
+  },
+  {
+    "id": "f030",
+    "name": "linear_search",
+    "code": "def linear_search(items, target):\n    return next((i for i, x in enumerate(items) if x == target), -1)"
+  },
+  {
+    "id": "f031",
+    "name": "sort_by_field",
+    "code": "def sort_by_field(rows, field):\n    return sorted(rows, key=lambda row: row[field])"
+  },
+  {
+    "id": "f032",
+    "name": "moving_average",
+    "code": "def moving_average(values, window):\n    return [sum(values[i:i+window])/window for i in range(len(values)-window+1)]"
+  },
+  {
+    "id": "f033",
+    "name": "median_value",
+    "code": "def median_value(values):\n    return statistics.median(values)"
+  },
+  {
+    "id": "f034",
+    "name": "standard_deviation",
+    "code": "def standard_deviation(values):\n    return statistics.stdev(values)"
+  },
+  {
+    "id": "f035",
+    "name": "minmax_scale",
+    "code": "def minmax_scale(values):\n    lo, hi = min(values), max(values)\n    return [(v-lo)/(hi-lo) if hi != lo else 0 for v in values]"
+  },
+  {
+    "id": "f036",
+    "name": "cosine_similarity",
+    "code": "def cosine_similarity(a, b):\n    return sum(x*y for x,y in zip(a,b))/(math.sqrt(sum(x*x for x in a))*math.sqrt(sum(y*y for y in b)))"
+  },
+  {
+    "id": "f037",
+    "name": "euclidean_distance",
+    "code": "def euclidean_distance(a, b):\n    return math.sqrt(sum((x-y)**2 for x,y in zip(a,b)))"
+  },
+  {
+    "id": "f038",
+    "name": "haversine_distance",
+    "code": "def haversine_distance(lat1, lon1, lat2, lon2):\n    p1, p2 = map(math.radians, (lat1,lat2))\n    dp = p2-p1\n    dl = math.radians(lon2-lon1)\n    a = math.sin(dp/2)**2 + math.cos(p1)*math.cos(p2)*math.sin(dl/2)**2\n    return 6371*2*math.asin(math.sqrt(a))"
+  },
+  {
+    "id": "f039",
+    "name": "calculate_discount",
+    "code": "def calculate_discount(price, rate):\n    return price * (1-rate)"
+  },
+  {
+    "id": "f040",
+    "name": "calculate_tax",
+    "code": "def calculate_tax(price, rate):\n    return price * rate"
+  },
+  {
+    "id": "f041",
+    "name": "compound_interest",
+    "code": "def compound_interest(principal, rate, years):\n    return principal * (1+rate)**years"
+  },
+  {
+    "id": "f042",
+    "name": "simple_interest",
+    "code": "def simple_interest(principal, rate, years):\n    return principal * rate * years"
+  },
+  {
+    "id": "f043",
+    "name": "convert_celsius",
+    "code": "def convert_celsius(celsius):\n    return celsius * 9/5 + 32"
+  },
+  {
+    "id": "f044",
+    "name": "convert_fahrenheit",
+    "code": "def convert_fahrenheit(fahrenheit):\n    return (fahrenheit-32) * 5/9"
+  },
+  {
+    "id": "f045",
+    "name": "base64_encode",
+    "code": "def base64_encode(data):\n    return base64.b64encode(data).decode(\"ascii\")"
+  },
+  {
+    "id": "f046",
+    "name": "base64_decode",
+    "code": "def base64_decode(text):\n    return base64.b64decode(text)"
+  },
+  {
+    "id": "f047",
+    "name": "hash_password",
+    "code": "def hash_password(password, salt):\n    return hashlib.pbkdf2_hmac(\"sha256\", password.encode(), salt, 600000)"
+  },
+  {
+    "id": "f048",
+    "name": "generate_token",
+    "code": "def generate_token(length):\n    return secrets.token_urlsafe(length)"
+  },
+  {
+    "id": "f049",
+    "name": "constant_time_equal",
+    "code": "def constant_time_equal(left, right):\n    return hmac.compare_digest(left, right)"
+  },
+  {
+    "id": "f050",
+    "name": "extract_domain",
+    "code": "def extract_domain(url):\n    return urllib.parse.urlparse(url).hostname"
+  },
+  {
+    "id": "f051",
+    "name": "encode_query_params",
+    "code": "def encode_query_params(params):\n    return urllib.parse.urlencode(params)"
+  },
+  {
+    "id": "f052",
+    "name": "parse_query_params",
+    "code": "def parse_query_params(url):\n    return urllib.parse.parse_qs(urllib.parse.urlparse(url).query)"
+  },
+  {
+    "id": "f053",
+    "name": "retry_call",
+    "code": "def retry_call(func, attempts):\n    for i in range(attempts):\n        try: return func()\n        except OSError:\n            if i == attempts-1: raise\n            time.sleep(2**i)"
+  },
+  {
+    "id": "f054",
+    "name": "paginate_records",
+    "code": "def paginate_records(records, page, size):\n    return records[(page-1)*size:page*size]"
+  },
+  {
+    "id": "f055",
+    "name": "validate_ipv4",
+    "code": "def validate_ipv4(value):\n    try:\n        return isinstance(ipaddress.ip_address(value), ipaddress.IPv4Address)\n    except ValueError: return False"
+  },
+  {
+    "id": "f056",
+    "name": "extract_ipv4",
+    "code": "def extract_ipv4(text):\n    return re.findall(r\"\\b(?:\\d{1,3}\\.){3}\\d{1,3}\\b\", text)"
+  },
+  {
+    "id": "f057",
+    "name": "remove_duplicates_sorted",
+    "code": "def remove_duplicates_sorted(items):\n    return sorted(set(items))"
+  },
+  {
+    "id": "f058",
+    "name": "intersection_sets",
+    "code": "def intersection_sets(left, right):\n    return set(left) & set(right)"
+  },
+  {
+    "id": "f059",
+    "name": "difference_sets",
+    "code": "def difference_sets(left, right):\n    return set(left) - set(right)"
+  },
+  {
+    "id": "f060",
+    "name": "transpose_matrix",
+    "code": "def transpose_matrix(rows):\n    return [list(col) for col in zip(*rows)]"
+  },
+  {
+    "id": "f061",
+    "name": "matrix_trace",
+    "code": "def matrix_trace(rows):\n    return sum(row[i] for i, row in enumerate(rows))"
+  },
+  {
+    "id": "f062",
+    "name": "rotate_list",
+    "code": "def rotate_list(items, k):\n    k %= len(items)\n    return items[-k:] + items[:-k]"
+  },
+  {
+    "id": "f063",
+    "name": "balanced_brackets",
+    "code": "def balanced_brackets(text):\n    stack = []\n    pairs = {\"(\": \")\", \"[\": \"]\", \"{\": \"}\"}\n    for ch in text:\n        if ch in pairs: stack.append(pairs[ch])\n        elif ch in pairs.values() and (not stack or stack.pop() != ch): return False\n    return not stack"
+  },
+  {
+    "id": "f064",
+    "name": "fibonacci_number",
+    "code": "def fibonacci_number(n):\n    a, b = 0, 1\n    for _ in range(n): a, b = b, a+b\n    return a"
+  },
+  {
+    "id": "f065",
+    "name": "factorial_number",
+    "code": "def factorial_number(n):\n    return math.prod(range(1, n+1))"
+  },
+  {
+    "id": "f066",
+    "name": "greatest_common_divisor",
+    "code": "def greatest_common_divisor(a, b):\n    while b: a, b = b, a % b\n    return abs(a)"
+  },
+  {
+    "id": "f067",
+    "name": "least_common_multiple",
+    "code": "def least_common_multiple(a, b):\n    return abs(a*b)//math.gcd(a,b) if a and b else 0"
+  },
+  {
+    "id": "f068",
+    "name": "is_prime",
+    "code": "def is_prime(n):\n    return n >= 2 and all(n%i for i in range(2, math.isqrt(n)+1))"
+  },
+  {
+    "id": "f069",
+    "name": "sieve_primes",
+    "code": "def sieve_primes(n):\n    sieve = [True]*(n+1)\n    sieve[:2] = [False, False]\n    for p in range(2, math.isqrt(n)+1):\n        if sieve[p]: sieve[p*p:n+1:p] = [False]*len(range(p*p,n+1,p))\n    return [i for i, ok in enumerate(sieve) if ok]"
+  },
+  {
+    "id": "f070",
+    "name": "parse_boolean",
+    "code": "def parse_boolean(value):\n    return value.strip().lower() in {\"true\", \"yes\", \"1\", \"on\"}"
+  },
+  {
+    "id": "f071",
+    "name": "safe_int",
+    "code": "def safe_int(value, default=0):\n    try: return int(value)\n    except (ValueError, TypeError): return default"
+  }
+]

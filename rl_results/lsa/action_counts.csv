@@ -1,0 +1,211 @@
+seed,policy,arm,semantic_weight,count
+11,LinUCB,0,0.0,0
+11,LinUCB,1,0.7,20
+11,LinUCB,2,0.75,52
+11,LinUCB,3,0.8,0
+11,LinUCB,4,0.85,0
+11,LinUCB,5,0.9,0
+11,LinUCB,6,1.0,0
+11,Best fixed,0,0.0,72
+11,Best fixed,1,0.7,0
+11,Best fixed,2,0.75,0
+11,Best fixed,3,0.8,0
+11,Best fixed,4,0.85,0
+11,Best fixed,5,0.9,0
+11,Best fixed,6,1.0,0
+11,Cheapest (BM25),0,0.0,72
+11,Cheapest (BM25),1,0.7,0
+11,Cheapest (BM25),2,0.75,0
+11,Cheapest (BM25),3,0.8,0
+11,Cheapest (BM25),4,0.85,0
+11,Cheapest (BM25),5,0.9,0
+11,Cheapest (BM25),6,1.0,0
+11,Semantic only,0,0.0,0
+11,Semantic only,1,0.7,0
+11,Semantic only,2,0.75,0
+11,Semantic only,3,0.8,0
+11,Semantic only,4,0.85,0
+11,Semantic only,5,0.9,0
+11,Semantic only,6,1.0,72
+11,Random,0,0.0,13
+11,Random,1,0.7,11
+11,Random,2,0.75,11
+11,Random,3,0.8,7
+11,Random,4,0.85,11
+11,Random,5,0.9,6
+11,Random,6,1.0,13
+11,Project 1 (75/25),0,0.0,0
+11,Project 1 (75/25),1,0.7,0
+11,Project 1 (75/25),2,0.75,72
+11,Project 1 (75/25),3,0.8,0
+11,Project 1 (75/25),4,0.85,0
+11,Project 1 (75/25),5,0.9,0
+11,Project 1 (75/25),6,1.0,0
+22,LinUCB,0,0.0,71
+22,LinUCB,1,0.7,0
+22,LinUCB,2,0.75,0
+22,LinUCB,3,0.8,0
+22,LinUCB,4,0.85,0
+22,LinUCB,5,0.9,1
+22,LinUCB,6,1.0,0
+22,Best fixed,0,0.0,72
+22,Best fixed,1,0.7,0
+22,Best fixed,2,0.75,0
+22,Best fixed,3,0.8,0
+22,Best fixed,4,0.85,0
+22,Best fixed,5,0.9,0
+22,Best fixed,6,1.0,0
+22,Cheapest (BM25),0,0.0,72
+22,Cheapest (BM25),1,0.7,0
+22,Cheapest (BM25),2,0.75,0
+22,Cheapest (BM25),3,0.8,0
+22,Cheapest (BM25),4,0.85,0
+22,Cheapest (BM25),5,0.9,0
+22,Cheapest (BM25),6,1.0,0
+22,Semantic only,0,0.0,0
+22,Semantic only,1,0.7,0
+22,Semantic only,2,0.75,0
+22,Semantic only,3,0.8,0
+22,Semantic only,4,0.85,0
+22,Semantic only,5,0.9,0
+22,Semantic only,6,1.0,72
+22,Random,0,0.0,13
+22,Random,1,0.7,10
+22,Random,2,0.75,14
+22,Random,3,0.8,9
+22,Random,4,0.85,11
+22,Random,5,0.9,8
+22,Random,6,1.0,7
+22,Project 1 (75/25),0,0.0,0
+22,Project 1 (75/25),1,0.7,0
+22,Project 1 (75/25),2,0.75,72
+22,Project 1 (75/25),3,0.8,0
+22,Project 1 (75/25),4,0.85,0
+22,Project 1 (75/25),5,0.9,0
+22,Project 1 (75/25),6,1.0,0
+33,LinUCB,0,0.0,6
+33,LinUCB,1,0.7,0
+33,LinUCB,2,0.75,0
+33,LinUCB,3,0.8,0
+33,LinUCB,4,0.85,0
+33,LinUCB,5,0.9,20
+33,LinUCB,6,1.0,46
+33,Best fixed,0,0.0,72
+33,Best fixed,1,0.7,0
+33,Best fixed,2,0.75,0
+33,Best fixed,3,0.8,0
+33,Best fixed,4,0.85,0
+33,Best fixed,5,0.9,0
+33,Best fixed,6,1.0,0
+33,Cheapest (BM25),0,0.0,72
+33,Cheapest (BM25),1,0.7,0
+33,Cheapest (BM25),2,0.75,0
+33,Cheapest (BM25),3,0.8,0
+33,Cheapest (BM25),4,0.85,0
+33,Cheapest (BM25),5,0.9,0
+33,Cheapest (BM25),6,1.0,0
+33,Semantic only,0,0.0,0
+33,Semantic only,1,0.7,0
+33,Semantic only,2,0.75,0
+33,Semantic only,3,0.8,0
+33,Semantic only,4,0.85,0
+33,Semantic only,5,0.9,0
+33,Semantic only,6,1.0,72
+33,Random,0,0.0,7
+33,Random,1,0.7,13
+33,Random,2,0.75,10
+33,Random,3,0.8,9
+33,Random,4,0.85,12
+33,Random,5,0.9,9
+33,Random,6,1.0,12
+33,Project 1 (75/25),0,0.0,0
+33,Project 1 (75/25),1,0.7,0
+33,Project 1 (75/25),2,0.75,72
+33,Project 1 (75/25),3,0.8,0
+33,Project 1 (75/25),4,0.85,0
+33,Project 1 (75/25),5,0.9,0
+33,Project 1 (75/25),6,1.0,0
+44,LinUCB,0,0.0,0
+44,LinUCB,1,0.7,52
+44,LinUCB,2,0.75,0
+44,LinUCB,3,0.8,0
+44,LinUCB,4,0.85,0
+44,LinUCB,5,0.9,0
+44,LinUCB,6,1.0,20
+44,Best fixed,0,0.0,72
+44,Best fixed,1,0.7,0
+44,Best fixed,2,0.75,0
+44,Best fixed,3,0.8,0
+44,Best fixed,4,0.85,0
+44,Best fixed,5,0.9,0
+44,Best fixed,6,1.0,0
+44,Cheapest (BM25),0,0.0,72
+44,Cheapest (BM25),1,0.7,0
+44,Cheapest (BM25),2,0.75,0
+44,Cheapest (BM25),3,0.8,0
+44,Cheapest (BM25),4,0.85,0
+44,Cheapest (BM25),5,0.9,0
+44,Cheapest (BM25),6,1.0,0
+44,Semantic only,0,0.0,0
+44,Semantic only,1,0.7,0
+44,Semantic only,2,0.75,0
+44,Semantic only,3,0.8,0
+44,Semantic only,4,0.85,0
+44,Semantic only,5,0.9,0
+44,Semantic only,6,1.0,72
+44,Random,0,0.0,16
+44,Random,1,0.7,8
+44,Random,2,0.75,12
+44,Random,3,0.8,5
+44,Random,4,0.85,10
+44,Random,5,0.9,12
+44,Random,6,1.0,9
+44,Project 1 (75/25),0,0.0,0
+44,Project 1 (75/25),1,0.7,0
+44,Project 1 (75/25),2,0.75,72
+44,Project 1 (75/25),3,0.8,0
+44,Project 1 (75/25),4,0.85,0
+44,Project 1 (75/25),5,0.9,0
+44,Project 1 (75/25),6,1.0,0
+55,LinUCB,0,0.0,0
+55,LinUCB,1,0.7,0
+55,LinUCB,2,0.75,0
+55,LinUCB,3,0.8,52
+55,LinUCB,4,0.85,0
+55,LinUCB,5,0.9,0
+55,LinUCB,6,1.0,20
+55,Best fixed,0,0.0,72
+55,Best fixed,1,0.7,0
+55,Best fixed,2,0.75,0
+55,Best fixed,3,0.8,0
+55,Best fixed,4,0.85,0
+55,Best fixed,5,0.9,0
+55,Best fixed,6,1.0,0
+55,Cheapest (BM25),0,0.0,72
+55,Cheapest (BM25),1,0.7,0
+55,Cheapest (BM25),2,0.75,0
+55,Cheapest (BM25),3,0.8,0
+55,Cheapest (BM25),4,0.85,0
+55,Cheapest (BM25),5,0.9,0
+55,Cheapest (BM25),6,1.0,0
+55,Semantic only,0,0.0,0
+55,Semantic only,1,0.7,0
+55,Semantic only,2,0.75,0
+55,Semantic only,3,0.8,0
+55,Semantic only,4,0.85,0
+55,Semantic only,5,0.9,0
+55,Semantic only,6,1.0,72
+55,Random,0,0.0,11
+55,Random,1,0.7,5
+55,Random,2,0.75,14
+55,Random,3,0.8,16
+55,Random,4,0.85,6
+55,Random,5,0.9,15
+55,Random,6,1.0,5
+55,Project 1 (75/25),0,0.0,0
+55,Project 1 (75/25),1,0.7,0
+55,Project 1 (75/25),2,0.75,72
+55,Project 1 (75/25),3,0.8,0
+55,Project 1 (75/25),4,0.85,0
+55,Project 1 (75/25),5,0.9,0
+55,Project 1 (75/25),6,1.0,0

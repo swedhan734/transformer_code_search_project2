@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "f000-q0",
+    "query": "prepare a mail address for case insensitive comparison",
+    "relevant_id": "f000",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f000-q1",
+    "query": "remove surrounding whitespace and lowercase an electronic mail address",
+    "relevant_id": "f000",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f000-q2",
+    "query": "find the normalize_email function",
+    "relevant_id": "f000",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f001-q0",
+    "query": "check whether a mail address has a plausible format",
+    "relevant_id": "f001",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f001-q1",
+    "query": "reject malformed electronic mail strings",
+    "relevant_id": "f001",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f001-q2",
+    "query": "find the validate_email function",
+    "relevant_id": "f001",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f002-q0",
+    "query": "make a human readable URL fragment from a heading",
+    "relevant_id": "f002",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f002-q1",
+    "query": "convert article headings into lowercase hyphen separated links",
+    "relevant_id": "f002",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f002-q2",
+    "query": "find the slugify_title function",
+    "relevant_id": "f002",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f003-q0",
+    "query": "remove angle bracket tags from a web page string",
+    "relevant_id": "f003",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f003-q1",
+    "query": "extract plain text by discarding HTML tags",
+    "relevant_id": "f003",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f003-q2",
+    "query": "find the strip_markup function",
+    "relevant_id": "f003",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f004-q0",
+    "query": "shorten a long caption with an ellipsis",
+    "relevant_id": "f004",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f004-q1",
+    "query": "cut a string to a maximum display width",
+    "relevant_id": "f004",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f004-q2",
+    "query": "find the truncate_text function",
+    "relevant_id": "f004",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f005-q0",
+    "query": "find how many whitespace separated terms are present",
+    "relevant_id": "f005",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f005-q1",
+    "query": "measure the number of words in a sentence",
+    "relevant_id": "f005",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f005-q2",
+    "query": "find the count_words function",
+    "relevant_id": "f005",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f006-q0",
+    "query": "put sentence terms in the opposite order",
+    "relevant_id": "f006",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f006-q1",
+    "query": "reorder a phrase from last word to first",
+    "relevant_id": "f006",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f006-q2",
+    "query": "find the reverse_words function",
+    "relevant_id": "f006",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f007-q0",
+    "query": "determine if a phrase reads the same backwards",
+    "relevant_id": "f007",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f007-q1",
+    "query": "check symmetrical lettering while ignoring punctuation",
+    "relevant_id": "f007",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f007-q2",
+    "query": "find the is_palindrome function",
+    "relevant_id": "f007",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f008-q0",
+    "query": "read a year month day string into a calendar object",
+    "relevant_id": "f008",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f008-q1",
+    "query": "convert YYYY-MM-DD notation to a date",
+    "relevant_id": "f008",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f008-q2",
+    "query": "find the parse_iso_date function",
+    "relevant_id": "f008",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f009-q0",
+    "query": "render a calendar object in standard ISO notation",
+    "relevant_id": "f009",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f009-q1",
+    "query": "produce a year month day string from a date object",
+    "relevant_id": "f009",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f009-q2",
+    "query": "find the format_date function",
+    "relevant_id": "f009",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f010-q0",
+    "query": "measure the elapsed calendar days separating two dates",
+    "relevant_id": "f010",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f010-q1",
+    "query": "subtract two calendar dates to get a duration in days",
+    "relevant_id": "f010",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f010-q2",
+    "query": "find the days_between function",
+    "relevant_id": "f010",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f011-q0",
+    "query": "tell whether a calendar date is Saturday or Sunday",
+    "relevant_id": "f011",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f011-q1",
+    "query": "detect nonworking days at the end of the week",
+    "relevant_id": "f011",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f011-q2",
+    "query": "find the is_weekend function",
+    "relevant_id": "f011",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f012-q0",
+    "query": "advance a date while skipping Saturday and Sunday",
+    "relevant_id": "f012",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f012-q1",
+    "query": "compute a deadline after a number of weekdays",
+    "relevant_id": "f012",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f012-q2",
+    "query": "find the add_business_days function",
+    "relevant_id": "f012",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f013-q0",
+    "query": "convert a datetime to seconds since the epoch",
+    "relevant_id": "f013",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f013-q1",
+    "query": "represent a date and time as a POSIX integer",
+    "relevant_id": "f013",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f013-q2",
+    "query": "find the unix_timestamp function",
+    "relevant_id": "f013",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f014-q0",
+    "query": "deserialize a string containing JSON into Python objects",
+    "relevant_id": "f014",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f014-q1",
+    "query": "read structured JSON content into a dictionary or list",
+    "relevant_id": "f014",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f014-q2",
+    "query": "find the parse_json function",
+    "relevant_id": "f014",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f015-q0",
+    "query": "save structured objects to a JSON document on disk",
+    "relevant_id": "f015",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f015-q1",
+    "query": "serialize a Python object into a formatted file",
+    "relevant_id": "f015",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f015-q2",
+    "query": "find the write_json function",
+    "relevant_id": "f015",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f016-q0",
+    "query": "load tabular comma separated records into dictionaries",
+    "relevant_id": "f016",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f016-q1",
+    "query": "import a spreadsheet style text file with header fields",
+    "relevant_id": "f016",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f016-q2",
+    "query": "find the read_csv_rows function",
+    "relevant_id": "f016",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f017-q0",
+    "query": "export dictionaries as comma separated tabular records",
+    "relevant_id": "f017",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f017-q1",
+    "query": "save records in a spreadsheet compatible text format",
+    "relevant_id": "f017",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f017-q2",
+    "query": "find the write_csv_rows function",
+    "relevant_id": "f017",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f018-q0",
+    "query": "obtain the filename suffix after the final dot",
+    "relevant_id": "f018",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f018-q1",
+    "query": "identify a file type by its trailing extension",
+    "relevant_id": "f018",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f018-q2",
+    "query": "find the file_extension function",
+    "relevant_id": "f018",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f019-q0",
+    "query": "compute a cryptographic fingerprint for file contents",
+    "relevant_id": "f019",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f019-q1",
+    "query": "produce a hexadecimal checksum using SHA-256",
+    "relevant_id": "f019",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f019-q2",
+    "query": "find the file_sha256 function",
+    "relevant_id": "f019",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f020-q0",
+    "query": "create a folder and its missing parent folders",
+    "relevant_id": "f020",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f020-q1",
+    "query": "make a nested filesystem location without failing if it exists",
+    "relevant_id": "f020",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f020-q2",
+    "query": "find the ensure_directory function",
+    "relevant_id": "f020",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f021-q0",
+    "query": "discover source files recursively under a folder",
+    "relevant_id": "f021",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f021-q1",
+    "query": "find all Python scripts in a directory tree",
+    "relevant_id": "f021",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f021-q2",
+    "query": "find the list_python_files function",
+    "relevant_id": "f021",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f022-q0",
+    "query": "remove repeated elements without changing first occurrence order",
+    "relevant_id": "f022",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f022-q1",
+    "query": "keep the earliest copy of each item in a sequence",
+    "relevant_id": "f022",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f022-q2",
+    "query": "find the deduplicate_ordered function",
+    "relevant_id": "f022",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f023-q0",
+    "query": "turn a list of lists into one sequence",
+    "relevant_id": "f023",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f023-q1",
+    "query": "combine nested groups of elements into a single level",
+    "relevant_id": "f023",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f023-q2",
+    "query": "find the flatten_nested function",
+    "relevant_id": "f023",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f024-q0",
+    "query": "divide a sequence into batches of equal maximum size",
+    "relevant_id": "f024",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f024-q1",
+    "query": "split records into groups of a specified length",
+    "relevant_id": "f024",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f024-q2",
+    "query": "find the chunk_list function",
+    "relevant_id": "f024",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f025-q0",
+    "query": "collect records with the same field into buckets",
+    "relevant_id": "f025",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f025-q1",
+    "query": "partition dictionaries according to a selected attribute",
+    "relevant_id": "f025",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f025-q2",
+    "query": "find the group_by_key function",
+    "relevant_id": "f025",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f026-q0",
+    "query": "combine two mappings with the second one taking precedence",
+    "relevant_id": "f026",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f026-q1",
+    "query": "overlay key value collections and overwrite conflicts",
+    "relevant_id": "f026",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f026-q2",
+    "query": "find the merge_dicts function",
+    "relevant_id": "f026",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f027-q0",
+    "query": "swap mapping keys with their associated values",
+    "relevant_id": "f027",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f027-q1",
+    "query": "reverse a dictionary lookup direction",
+    "relevant_id": "f027",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f027-q2",
+    "query": "find the invert_dict function",
+    "relevant_id": "f027",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f028-q0",
+    "query": "identify the most commonly occurring elements",
+    "relevant_id": "f028",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f028-q1",
+    "query": "find the k items with the highest occurrence counts",
+    "relevant_id": "f028",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f028-q2",
+    "query": "find the top_k_frequent function",
+    "relevant_id": "f028",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f029-q0",
+    "query": "locate an element efficiently in a sorted sequence",
+    "relevant_id": "f029",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f029-q1",
+    "query": "find the index of a value by repeatedly narrowing an ordered range",
+    "relevant_id": "f029",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f029-q2",
+    "query": "find the binary_search function",
+    "relevant_id": "f029",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f030-q0",
+    "query": "scan a sequence for the first matching value",
+    "relevant_id": "f030",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f030-q1",
+    "query": "find an item index by checking elements one at a time",
+    "relevant_id": "f030",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f030-q2",
+    "query": "find the linear_search function",
+    "relevant_id": "f030",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f031-q0",
+    "query": "arrange records according to one dictionary attribute",
+    "relevant_id": "f031",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f031-q1",
+    "query": "order a list of mappings by a selected column",
+    "relevant_id": "f031",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f031-q2",
+    "query": "find the sort_by_field function",
+    "relevant_id": "f031",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f032-q0",
+    "query": "smooth a numeric series using a sliding mean",
+    "relevant_id": "f032",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f032-q1",
+    "query": "compute the average of each successive fixed length interval",
+    "relevant_id": "f032",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f032-q2",
+    "query": "find the moving_average function",
+    "relevant_id": "f032",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f033-q0",
+    "query": "find the middle observation in a numeric sample",
+    "relevant_id": "f033",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f033-q1",
+    "query": "calculate the fiftieth percentile of a set of numbers",
+    "relevant_id": "f033",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f033-q2",
+    "query": "find the median_value function",
+    "relevant_id": "f033",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f034-q0",
+    "query": "measure the sample spread around its mean",
+    "relevant_id": "f034",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f034-q1",
+    "query": "calculate the square root of sample variance",
+    "relevant_id": "f034",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f034-q2",
+    "query": "find the standard_deviation function",
+    "relevant_id": "f034",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f035-q0",
+    "query": "rescale numeric observations into the interval zero to one",
+    "relevant_id": "f035",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f035-q1",
+    "query": "normalize a series using its smallest and largest values",
+    "relevant_id": "f035",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f035-q2",
+    "query": "find the minmax_scale function",
+    "relevant_id": "f035",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f036-q0",
+    "query": "compare two vectors using the angle between them",
+    "relevant_id": "f036",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f036-q1",
+    "query": "measure directional agreement between numeric embeddings",
+    "relevant_id": "f036",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f036-q2",
+    "query": "find the cosine_similarity function",
+    "relevant_id": "f036",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f037-q0",
+    "query": "compute straight line separation between two points",
+    "relevant_id": "f037",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f037-q1",
+    "query": "measure geometric distance between coordinate vectors",
+    "relevant_id": "f037",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f037-q2",
+    "query": "find the euclidean_distance function",
+    "relevant_id": "f037",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f038-q0",
+    "query": "calculate great circle distance between geographic coordinates",
+    "relevant_id": "f038",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f038-q1",
+    "query": "estimate kilometers separating two locations on Earth",
+    "relevant_id": "f038",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f038-q2",
+    "query": "find the haversine_distance function",
+    "relevant_id": "f038",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f039-q0",
+    "query": "reduce a price by a percentage rebate",
+    "relevant_id": "f039",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f039-q1",
+    "query": "find what a buyer pays after a fractional markdown",
+    "relevant_id": "f039",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f039-q2",
+    "query": "find the calculate_discount function",
+    "relevant_id": "f039",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f040-q0",
+    "query": "determine the levy owed on a taxable amount",
+    "relevant_id": "f040",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f040-q1",
+    "query": "compute the tax portion of a purchase",
+    "relevant_id": "f040",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f040-q2",
+    "query": "find the calculate_tax function",
+    "relevant_id": "f040",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f041-q0",
+    "query": "calculate investment growth with yearly reinvested earnings",
+    "relevant_id": "f041",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f041-q1",
+    "query": "find the future balance when interest earns interest",
+    "relevant_id": "f041",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f041-q2",
+    "query": "find the compound_interest function",
+    "relevant_id": "f041",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f042-q0",
+    "query": "compute interest without reinvesting previous earnings",
+    "relevant_id": "f042",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f042-q1",
+    "query": "find the financing charge at a constant annual rate without compounding",
+    "relevant_id": "f042",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f042-q2",
+    "query": "find the simple_interest function",
+    "relevant_id": "f042",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f043-q0",
+    "query": "change a temperature from centigrade into Fahrenheit",
+    "relevant_id": "f043",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f043-q1",
+    "query": "translate Celsius degrees to the US temperature scale",
+    "relevant_id": "f043",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f043-q2",
+    "query": "find the convert_celsius function",
+    "relevant_id": "f043",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f044-q0",
+    "query": "change a US temperature reading into centigrade",
+    "relevant_id": "f044",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f044-q1",
+    "query": "translate Fahrenheit degrees to Celsius",
+    "relevant_id": "f044",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f044-q2",
+    "query": "find the convert_fahrenheit function",
+    "relevant_id": "f044",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f045-q0",
+    "query": "turn binary bytes into printable ASCII transport text",
+    "relevant_id": "f045",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f045-q1",
+    "query": "represent raw bytes using the base sixty four alphabet",
+    "relevant_id": "f045",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f045-q2",
+    "query": "find the base64_encode function",
+    "relevant_id": "f045",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f046-q0",
+    "query": "recover original bytes from base sixty four text",
+    "relevant_id": "f046",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f046-q1",
+    "query": "decode printable binary transport representation",
+    "relevant_id": "f046",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f046-q2",
+    "query": "find the base64_decode function",
+    "relevant_id": "f046",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f047-q0",
+    "query": "derive a salted password verifier using repeated hashing",
+    "relevant_id": "f047",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f047-q1",
+    "query": "create a slow cryptographic digest for a user secret",
+    "relevant_id": "f047",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f047-q2",
+    "query": "find the hash_password function",
+    "relevant_id": "f047",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f048-q0",
+    "query": "make an unpredictable URL safe authentication credential",
+    "relevant_id": "f048",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f048-q1",
+    "query": "generate a random secret suitable for a web session",
+    "relevant_id": "f048",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f048-q2",
+    "query": "find the generate_token function",
+    "relevant_id": "f048",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f049-q0",
+    "query": "compare secrets without leaking information through timing",
+    "relevant_id": "f049",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f049-q1",
+    "query": "check two authentication values with a timing resistant comparison",
+    "relevant_id": "f049",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f049-q2",
+    "query": "find the constant_time_equal function",
+    "relevant_id": "f049",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f050-q0",
+    "query": "obtain the host portion of a web address",
+    "relevant_id": "f050",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f050-q1",
+    "query": "find the internet domain name from a URL",
+    "relevant_id": "f050",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f050-q2",
+    "query": "find the extract_domain function",
+    "relevant_id": "f050",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f051-q0",
+    "query": "convert a dictionary into URL query string parameters",
+    "relevant_id": "f051",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f051-q1",
+    "query": "escape HTTP request arguments into key value pairs",
+    "relevant_id": "f051",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f051-q2",
+    "query": "find the encode_query_params function",
+    "relevant_id": "f051",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f052-q0",
+    "query": "extract request arguments from the question mark portion of a link",
+    "relevant_id": "f052",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f052-q1",
+    "query": "read URL query fields into a mapping",
+    "relevant_id": "f052",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f052-q2",
+    "query": "find the parse_query_params function",
+    "relevant_id": "f052",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f053-q0",
+    "query": "repeat a failing operation using exponential backoff",
+    "relevant_id": "f053",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f053-q1",
+    "query": "try a transiently failing network operation again after increasing delays",
+    "relevant_id": "f053",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f053-q2",
+    "query": "find the retry_call function",
+    "relevant_id": "f053",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f054-q0",
+    "query": "return one numbered page from a larger collection",
+    "relevant_id": "f054",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f054-q1",
+    "query": "slice results according to page number and page length",
+    "relevant_id": "f054",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f054-q2",
+    "query": "find the paginate_records function",
+    "relevant_id": "f054",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f055-q0",
+    "query": "check whether text is a valid four octet network address",
+    "relevant_id": "f055",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f055-q1",
+    "query": "reject invalid IPv4 address strings",
+    "relevant_id": "f055",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f055-q2",
+    "query": "find the validate_ipv4 function",
+    "relevant_id": "f055",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f056-q0",
+    "query": "find dotted quad address candidates inside a log",
+    "relevant_id": "f056",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f056-q1",
+    "query": "pull possible IPv4 strings out of free form text",
+    "relevant_id": "f056",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f056-q2",
+    "query": "find the extract_ipv4 function",
+    "relevant_id": "f056",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f057-q0",
+    "query": "return the unique elements in ascending order",
+    "relevant_id": "f057",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f057-q1",
+    "query": "discard repeated values then sort the remaining collection",
+    "relevant_id": "f057",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f057-q2",
+    "query": "find the remove_duplicates_sorted function",
+    "relevant_id": "f057",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f058-q0",
+    "query": "find elements shared by two collections",
+    "relevant_id": "f058",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f058-q1",
+    "query": "return values occurring in both input groups",
+    "relevant_id": "f058",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f058-q2",
+    "query": "find the intersection_sets function",
+    "relevant_id": "f058",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f059-q0",
+    "query": "find members of the first collection absent from the second",
+    "relevant_id": "f059",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f059-q1",
+    "query": "remove values that occur in the other input group",
+    "relevant_id": "f059",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f059-q2",
+    "query": "find the difference_sets function",
+    "relevant_id": "f059",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f060-q0",
+    "query": "exchange rows and columns in a rectangular array",
+    "relevant_id": "f060",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f060-q1",
+    "query": "flip a matrix across its main diagonal",
+    "relevant_id": "f060",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f060-q2",
+    "query": "find the transpose_matrix function",
+    "relevant_id": "f060",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f061-q0",
+    "query": "sum the entries on the main diagonal of a square array",
+    "relevant_id": "f061",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f061-q1",
+    "query": "compute the diagonal total of a matrix",
+    "relevant_id": "f061",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f061-q2",
+    "query": "find the matrix_trace function",
+    "relevant_id": "f061",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f062-q0",
+    "query": "shift a sequence cyclically to the right",
+    "relevant_id": "f062",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f062-q1",
+    "query": "move the last k elements to the beginning",
+    "relevant_id": "f062",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f062-q2",
+    "query": "find the rotate_list function",
+    "relevant_id": "f062",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f063-q0",
+    "query": "verify matching and nested parentheses in an expression",
+    "relevant_id": "f063",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f063-q1",
+    "query": "check whether opening and closing delimiters are correctly paired",
+    "relevant_id": "f063",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f063-q2",
+    "query": "find the balanced_brackets function",
+    "relevant_id": "f063",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f064-q0",
+    "query": "compute a term in the sequence where each number sums the preceding two",
+    "relevant_id": "f064",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f064-q1",
+    "query": "find the nth Fibonacci value iteratively",
+    "relevant_id": "f064",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f064-q2",
+    "query": "find the fibonacci_number function",
+    "relevant_id": "f064",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f065-q0",
+    "query": "multiply all positive integers up to a specified number",
+    "relevant_id": "f065",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f065-q1",
+    "query": "calculate n factorial without recursion",
+    "relevant_id": "f065",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f065-q2",
+    "query": "find the factorial_number function",
+    "relevant_id": "f065",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f066-q0",
+    "query": "find the largest integer dividing both inputs",
+    "relevant_id": "f066",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f066-q1",
+    "query": "use the Euclidean algorithm to obtain a shared divisor",
+    "relevant_id": "f066",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f066-q2",
+    "query": "find the greatest_common_divisor function",
+    "relevant_id": "f066",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f067-q0",
+    "query": "find the smallest positive integer divisible by both inputs",
+    "relevant_id": "f067",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f067-q1",
+    "query": "compute a shared multiple using the common divisor",
+    "relevant_id": "f067",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f067-q2",
+    "query": "find the least_common_multiple function",
+    "relevant_id": "f067",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f068-q0",
+    "query": "determine if a number has only two positive divisors",
+    "relevant_id": "f068",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f068-q1",
+    "query": "test primality by trying factors up to the square root",
+    "relevant_id": "f068",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f068-q2",
+    "query": "find the is_prime function",
+    "relevant_id": "f068",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f069-q0",
+    "query": "list all prime numbers up to a numeric bound",
+    "relevant_id": "f069",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f069-q1",
+    "query": "find primes by crossing out composite multiples",
+    "relevant_id": "f069",
+    "group": "paraphrase",
+    "split": "test"
+  },
+  {
+    "id": "f069-q2",
+    "query": "find the sieve_primes function",
+    "relevant_id": "f069",
+    "group": "identifier",
+    "split": "test"
+  },
+  {
+    "id": "f070-q0",
+    "query": "interpret common affirmative text as a truth value",
+    "relevant_id": "f070",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f070-q1",
+    "query": "convert configuration strings such as yes and on to a flag",
+    "relevant_id": "f070",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f070-q2",
+    "query": "find the parse_boolean function",
+    "relevant_id": "f070",
+    "group": "identifier",
+    "split": "train"
+  },
+  {
+    "id": "f071-q0",
+    "query": "convert text to an integer with a fallback on bad input",
+    "relevant_id": "f071",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f071-q1",
+    "query": "return a default number when integer conversion fails",
+    "relevant_id": "f071",
+    "group": "paraphrase",
+    "split": "train"
+  },
+  {
+    "id": "f071-q2",
+    "query": "find the safe_int function",
+    "relevant_id": "f071",
+    "group": "identifier",
+    "split": "train"
+  }
+]

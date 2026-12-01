@@ -1,0 +1,124 @@
+{
+  "backend": "legacy",
+  "model": "Project 1 saved MiniLM rankings (not rerun)",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "alpha": 0.5,
+  "weights": [
+    0.0,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    1.0
+  ],
+  "features": [
+    "bias",
+    "length",
+    "identifier",
+    "code_punctuation",
+    "digits"
+  ],
+  "train_queries": 7,
+  "heldout_queries": 3,
+  "corpus_functions": null,
+  "best_fixed_weight": 0.0,
+  "training_arm_hit5": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "identifier_attack_hit5": null,
+  "deployment_seed": 11,
+  "limitations": "Legacy is retrospective and previously evaluated; fresh benchmark is AI-assisted, single-target, small; no real users; seeds share the same test set.",
+  "summary": [
+    {
+      "policy": "LinUCB",
+      "reward_mean": 1.0,
+      "reward_std": 0.0,
+      "hit1_mean": 1.0,
+      "hit1_std": 0.0,
+      "precision_mean": 0.26666666666666666,
+      "precision_std": 0.0,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "mrr_mean": 1.0,
+      "mrr_std": 0.0
+    },
+    {
+      "policy": "Best fixed",
+      "reward_mean": 1.0,
+      "reward_std": 0.0,
+      "hit1_mean": 1.0,
+      "hit1_std": 0.0,
+      "precision_mean": 0.26666666666666666,
+      "precision_std": 0.0,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "mrr_mean": 1.0,
+      "mrr_std": 0.0
+    },
+    {
+      "policy": "Cheapest (BM25)",
+      "reward_mean": 1.0,
+      "reward_std": 0.0,
+      "hit1_mean": 1.0,
+      "hit1_std": 0.0,
+      "precision_mean": 0.26666666666666666,
+      "precision_std": 0.0,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "mrr_mean": 1.0,
+      "mrr_std": 0.0
+    },
+    {
+      "policy": "Semantic only",
+      "reward_mean": 1.0,
+      "reward_std": 0.0,
+      "hit1_mean": 1.0,
+      "hit1_std": 0.0,
+      "precision_mean": 0.26666666666666666,
+      "precision_std": 0.0,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "mrr_mean": 1.0,
+      "mrr_std": 0.0
+    },
+    {
+      "policy": "Random",
+      "reward_mean": 1.0,
+      "reward_std": 0.0,
+      "hit1_mean": 1.0,
+      "hit1_std": 0.0,
+      "precision_mean": 0.26666666666666666,
+      "precision_std": 0.0,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "mrr_mean": 1.0,
+      "mrr_std": 0.0
+    },
+    {
+      "policy": "Project 1 (75/25)",
+      "reward_mean": 1.0,
+      "reward_std": 0.0,
+      "hit1_mean": 1.0,
+      "hit1_std": 0.0,
+      "precision_mean": 0.26666666666666666,
+      "precision_std": 0.0,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "mrr_mean": 1.0,
+      "mrr_std": 0.0
+    }
+  ]
+}

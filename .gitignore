@@ -1,0 +1,107 @@
+# ========================================
+# Python Virtual Environments
+# ========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ========================================
+# Python Cache and Compiled Files
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ========================================
+# Testing and Coverage
+# ========================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ========================================
+# Operating System Files
+# ========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# ========================================
+# IDE and Editor Settings
+# ========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========================================
+# Environment Variables and Secrets
+# ========================================
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# ========================================
+# Local Databases
+# ========================================
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db-wal
+*.db-shm
+
+# ========================================
+# Temporary Files and Logs
+# ========================================
+*.tmp
+*.temp
+*.log
+temp/
+tmp/
+logs/
+
+# ========================================
+# Model and Application Cache
+# ========================================
+.cache/
+model_cache/
+huggingface_cache/
+
+# ========================================
+# Python Build and Distribution
+# ========================================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ========================================
+# Jupyter Notebook Checkpoints
+# ========================================
+.ipynb_checkpoints/
+
+# ========================================
+# Downloaded Repositories
+# ========================================
+downloaded_repos/
+
+# ========================================
+# Personal Preparation Materials
+# ========================================
+VIDEO_SCRIPT.md
+SUBMISSION_CHECKLIST.md
+TEST_RESULTS.txt
+PROJECT1_README.md
+run_colab.ipynb
+RUN_PROJECT2_COLAB.ipynb
