@@ -4,6 +4,12 @@
 
 This project extends the group's original [Transformer Code Search](https://github.com/mustef2/transformer_code_search) application with a contextual bandit that learns query-dependent hybrid search weights from offline relevance feedback.
 
+## Project 2 — Video Demonstration
+
+The video presentation provides an overview of the project, the LinUCB algorithm, a live application demonstration, experimental results, reward-hacking analysis, and automated testing.
+
+**[Watch the Full Video Presentation on Google Drive](https://drive.google.com/file/d/1YkpVSTS9QLizcnZHaxSw77-0usIURbin/view?usp=drive_link)**
+
 ## Group members
 
 | Name | Student ID |
