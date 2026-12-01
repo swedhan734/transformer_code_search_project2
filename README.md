@@ -143,13 +143,3 @@ rl_results/transformer/         # generated on fresh MiniLM run
 README.md, FAILURE_ANALYSIS.md
 requirements.txt, tests/
 ```
-
-## 11. References and AI disclosure
-
-- Ruth Tamiru, Selected Topics in Software Engineering, Class 3: RL I, November 14, 2026, slides 15–16, 18, 24, 26–30 (LinUCB, reward table, held-out evaluation, code-search scenario).
-- Li, L., Chu, W., Langford, J., & Schapire, R. E. (2010). A Contextual-Bandit Approach to Personalized News Article Recommendation. WWW. https://arxiv.org/abs/1003.0146
-- Sutton, R. S., & Barto, A. G. (2018). Reinforcement Learning: An Introduction, 2nd ed., Chapter 2. MIT Press. http://incompleteideas.net/book/the-book-2nd.html
-- Sentence Transformers model: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
-- Original group code: https://github.com/mustef2/transformer_code_search (provided ZIP, archive commit 540929e3131be68a8ef0cae0017f464dd2864226).
-
-AI assistance (ChatGPT) was used to extend the original code, design the benchmark and tests, implement the learner and evaluation pipeline, and draft documentation and presentation materials. Feedback is simulated from labelled data; no live user feedback was collected. Diagnostic and retrospective results are distinguished from fresh Transformer evaluation.
